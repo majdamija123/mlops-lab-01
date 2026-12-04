@@ -1,16 +1,8 @@
-
-# Environnement Python
 venv_mlops/
-venv/
 .venv/
-
-# Fichiers Python temporaires
 __pycache__/
-*.py[cod]
-
-# Fichiers sensibles
+*.pyc
 .env
-
-# Logs temporaires
-logs/*
-!logs/.gitkeep
+logs/
+models/
+data/
