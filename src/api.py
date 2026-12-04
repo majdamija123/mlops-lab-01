@@ -1,5 +1,5 @@
 from __future__ import annotations
-
+import uuid
 
 """
 API FastAPI de prédiction de churn pour le lab MLOps.
@@ -83,9 +83,7 @@ class PredictRequest(BaseModel):
     avg_session_minutes: float = Field(..., ge=0.0, le=500.0)
     plan_type: str
     region: str
-    request_id: Optional[str] = None
-
-
+    "request_id": req.request_id or str(uuid.uuid4()),
 
 # ---------------------------------------------------------------------------
 # Cache de modèle en mémoire
